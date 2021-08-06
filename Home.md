@@ -4,8 +4,8 @@ Sorry I have not had time to get to this yet but here is an example of creating,
 
 ```csharp
 await using var chronicler = Chronicler.Begin();
-            var createResult = await chronicler.Create(sourceFile.FileName, _fileContentsBytes, default);
-            var moveResult = await chronicler.Move(sourceFile.FileName, destinationFile.FileName, default);
-            var deleteResult = await chronicler.Delete(destinationFile.FileName, default);
-            var commitResult = await chronicler.Commit();
+var createResult = await chronicler.Create(sourceFile.FileName, _fileContentsBytes, default);
+var moveResult = await chronicler.Move(sourceFile.FileName, destinationFile.FileName, default);
+var deleteResult = await chronicler.Delete(destinationFile.FileName, default);
+var commitResult = await chronicler.Commit();
 ```
